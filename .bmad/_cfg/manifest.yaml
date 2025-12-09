@@ -1,0 +1,9 @@
+installation:
+  version: 6.0.0-alpha.15
+  installDate: '2025-12-09T16:58:17.526Z'
+  lastUpdated: '2025-12-09T16:58:17.526Z'
+modules:
+  - core
+customModules: []
+ides:
+  - gemini
